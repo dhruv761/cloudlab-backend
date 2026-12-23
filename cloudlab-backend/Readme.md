@@ -1,0 +1,2 @@
+#TO RUN THE SPRINGBOOT APPLICATION
+mvn spring-boot:run 
